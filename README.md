@@ -23,20 +23,21 @@ Source code final project Desain Analisis Algoritma. Proyek ini membandingkan:
 python -m unittest discover -s tests -v                       # uji kebenaran (wajib lolos dulu)
 python eksperimen.py --kamus data/kata-dasar.txt --cepat      # uji coba singkat (beberapa detik)
 python eksperimen.py --kamus data/kata-dasar.txt              # eksperimen lengkap
-python analisis.py                                            # tabel ringkasan + grafik
+python analisis.py                                            # tabel ringkasan + grafik eksplorasi
+python gambar_artikel.py                                      # grafik final 300 DPI untuk artikel
 ```
 
 Semua keluaran tersimpan di `hasil/`:
 
 | File | Isi |
 |---|---|
-| `e1.csv`, `ringkasan_e1.csv`, `gambar_e1.png` | RQ1: A1–A3 terhadap panjang kata |
-| `e2.csv`, `ringkasan_e2.csv`, `gambar_e2.png` | RQ2: B1–B3 terhadap ukuran kamus |
-| `e3.csv`, `ringkasan_e3.csv`, `gambar_e3.png` | RQ2: B1–B3 terhadap panjang kata |
-| `konstanta.json`, `rq3_titik_potong.csv`, `gambar_rq3.png` | RQ3: titik potong prediksi vs empiris |
-| `mesin.json` | Spesifikasi mesin (cantumkan di artikel) |
+| `e1.csv`, `ringkasan_e1.csv`, `gambar_e1.png` | Skenario E1: A1–A3 terhadap panjang kata |
+| `e2.csv`, `ringkasan_e2.csv`, `gambar_e2.png` | Skenario E2: B1–B3 terhadap ukuran kamus |
+| `e3.csv`, `ringkasan_e3.csv`, `gambar_e3.png` | Skenario E3: B1–B3 terhadap panjang kata |
+| `gambar1_e1.png`, `gambar2_e3.png` | Grafik final untuk artikel (dihasilkan `gambar_artikel.py`) |
+| `mesin.json` | Spesifikasi mesin tempat eksperimen dijalankan |
 
-Untuk menjalankan sebagian saja: `python eksperimen.py --hanya e1` (pilihan: `e1 e2 e3 kalibrasi`).
+Untuk menjalankan sebagian saja: `python eksperimen.py --hanya e1` (pilihan: `e1 e2 e3`).
 
 ## Catatan metodologi
 
