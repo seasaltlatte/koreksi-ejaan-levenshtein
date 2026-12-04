@@ -1,0 +1,56 @@
+E1: Lapisan 1, waktu terhadap panjang kata
+  L=  1 A1_dnc    0.000001 s  operasi=4
+  L=  1 A2_memo   0.000003 s  operasi=4
+  L=  1 A3_tabel  0.000001 s  operasi=1
+  L=  2 A1_dnc    0.000003 s  operasi=19
+  L=  2 A2_memo   0.000005 s  operasi=9
+  L=  2 A3_tabel  0.000002 s  operasi=4
+  L=  3 A1_dnc    0.000010 s  operasi=94
+  L=  3 A2_memo   0.000008 s  operasi=16
+  L=  3 A3_tabel  0.000002 s  operasi=9
+  L=  4 A1_dnc    0.000051 s  operasi=481
+  L=  4 A2_memo   0.000012 s  operasi=25
+  L=  4 A3_tabel  0.000003 s  operasi=16
+  L=  5 A1_dnc    0.000251 s  operasi=2524
+  L=  5 A2_memo   0.000016 s  operasi=36
+  L=  5 A3_tabel  0.000005 s  operasi=25
+  L=  6 A1_dnc    0.001349 s  operasi=13483
+  L=  6 A2_memo   0.000024 s  operasi=49
+  L=  6 A3_tabel  0.000008 s  operasi=36
+  L=  7 A1_dnc    0.008658 s  operasi=72958
+  L=  7 A2_memo   0.000031 s  operasi=64
+  L=  7 A3_tabel  0.000007 s  operasi=49
+  L=  8 A1_dnc    0.041646 s  operasi=398593
+  L=  8 A2_memo   0.000031 s  operasi=81
+  L=  8 A3_tabel  0.000010 s  operasi=64
+  L=  9 A1_dnc    0.292742 s  operasi=2193844
+  L=  9 A2_memo   0.000034 s  operasi=100
+  L=  9 A3_tabel  0.000010 s  operasi=81
+  L= 10 A2_memo   0.000045 s  operasi=121
+  L= 10 A3_tabel  0.000012 s  operasi=100
+  L= 12 A2_memo   0.000069 s  operasi=169
+  L= 12 A3_tabel  0.000017 s  operasi=144
+  L= 15 A2_memo   0.000088 s  operasi=256
+  L= 15 A3_tabel  0.000025 s  operasi=225
+  L= 20 A2_memo   0.000219 s  operasi=441
+  L= 20 A3_tabel  0.000044 s  operasi=400
+  L= 25 A2_memo   0.000368 s  operasi=676
+  L= 25 A3_tabel  0.000184 s  operasi=625
+  L= 30 A2_memo   0.000422 s  operasi=961
+  L= 30 A3_tabel  0.000117 s  operasi=900
+  disimpan: hasil\e1.csv (39 baris)
+Kamus: 29596 kata dari data/kata-dasar.txt
+E2: Lapisan 2, waktu terhadap ukuran kamus
+  D=  1000 selesai (30 kueri)
+  D=  2500 selesai (30 kueri)
+  D=  5000 selesai (30 kueri)
+  D= 10000 selesai (30 kueri)
+  D= 20000 selesai (30 kueri)
+  D= 29596 selesai (30 kueri)
+  disimpan: hasil\e2.csv (540 baris)
+E3: Lapisan 2, waktu terhadap panjang kata dan jumlah kesalahan
+  144 kueri selesai
+  disimpan: hasil\e3.csv (432 baris)
+Kalibrasi RQ3
+  c1=1.584e-07  c2=4.311e-08
+exit=0
