@@ -1,2 +1,0 @@
-Kamus: 29596 kata dari data/kata-dasar.txt
-E3: Lapisan 2, waktu terhadap panjang kata dan jumlah kesalahan
